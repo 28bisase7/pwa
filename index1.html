@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#007bff">
+    <style>
+        body {font-family: Arial, Helvetica, sans-serif; text-align: center; padding: 10px}
+        .card {background: white; padding: 30px; border-radius: 10px}
+        h1 {color: #007bff;}
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Halo! Ini PWA Pertamaku</h1>
+        <p>Jika Anda melihat halaman ini saat offline, berarti PWA ini berhasil</p>
+    </div>
+
+    <script>
+        if ('serviceWorker' in navigator){
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('service-worker.js')
+                    .then(reg=>console.log('Service Worker Berhasil Didaftarkan'))
+                    .catch(err=>console.error('Pendaftaran Service Worker Gagal'))
+            });
+        }
+    </script>
+</body>
+</html>

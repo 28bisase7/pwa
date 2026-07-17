@@ -1,0 +1,14 @@
+{
+  "name": "Aplikasi PWA Belajar",
+  "short_name": "PWA Belajar",
+  "start_url": "./index.html",
+  "contentype": true,
+  "arvents": [],
+  "icons": [
+    {
+      "width": "522",
+      "height": "5ppx"
+    }
+  ],
+  ...
+}
